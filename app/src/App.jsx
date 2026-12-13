@@ -1,3 +1,4 @@
+
 import { useState, useEffect, useMemo } from 'react'
 import { Plus, Check, Pencil, Trash2, Search, X, BarChart3, ListTodo } from 'lucide-react'
 
@@ -124,17 +125,17 @@ function Filters({search,setSearch,category,setCategory,status,setStatus,sort,se
     <section className="filters">
       <div className="search">
         <Search size={17}/>
-        <input placeholder="найти задачу..." value={search}
+        <input placeholder="Поиск задач..." value={search}
           onChange={e=>setSearch(e.target.value)}/>
       </div>
 
       <select value={category} onChange={e=>setCategory(e.target.value)}>
-        <option>Категории</option>
+        <option>Все категории</option>
         {categories.map(c=><option key={c}>{c}</option>)}
       </select>
 
       <select value={status} onChange={e=>setStatus(e.target.value)}>
-        <option>Статус</option>
+        <option>Все статусы</option>
         <option>выполнено</option>
         <option>не выполнено</option>
         <option>в процессе</option>
@@ -276,7 +277,7 @@ export default function App() {
         <div className="content">
           <div className="heading">
             <div>
-              <small>Персональное планирование задач</small>
+              <small>ПЕРСОНАЛЬНОЕ ПЛАНИРОВАНИЕ ЗАДАЧ</small>
               <h1>{tab==='list'?'Мои задачи':'Статистика'}</h1>
               <p>Все важные дела в одном месте.</p>
             </div>
